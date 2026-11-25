@@ -1,7 +1,7 @@
 ---
 title: "Ashland, OR"
 date: 2026-11-22T19:37:42-08:00
-image: https://images.blog.cedard.top/post/lifestyle/cities_sojourns/ashland/image33.png
+image: https://images.blog.cedard.top/post/lifestyle/cities_sojourns/ashland/image-33.png
 description: And this our life, exempt from public haunt, / Finds tongues in trees, books in the running brooks, / Sermons in stones, and good in every thing. --As You Like It 2.1, William Shakespeare
 categories:
     - 城市驿站
