@@ -130,3 +130,8 @@ P.S. 晚饭在一家叫Hiro Ramen的地方吃的，给的量很足，炸鸡的�
 ![](https://images.blog.cedard.top/post/lifestyle/cities_sojourns/ashland/image-34.png)
 ![](https://images.blog.cedard.top/post/lifestyle/cities_sojourns/ashland/image-35.png)
 ![](https://images.blog.cedard.top/post/lifestyle/cities_sojourns/ashland/image-36.png)
+
+## Nov 27th, 2026
+最后一天开了六个小时的车，不下雪的Mount Shasta很漂亮。
+
+![](https://images.blog.cedard.top/post/lifestyle/cities_sojourns/ashland/image-37.png)
