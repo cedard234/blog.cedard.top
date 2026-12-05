@@ -4,19 +4,19 @@ links:
   - title: Fermiko
     description: 神隠しの物理学者
     website: https://alex-x-li.github.io/alex-li-site/
-    image: fermiko.png
+    image: https://images.blog.cedard.top/page/links/fermiko.png
   - title: TangerineSoda
     description: Soda Fridge
     website: https://world.tangerinesoda.fun/
-    image: tangerinesoda.jpg
+    image: https://images.blog.cedard.top/page/links/tangerinesoda.jpg
   - title: Lao_Liu
     description: Male / Lazy / Coding
     website: https://blog.udon.eu.org/
-    image: laoliu.png
+    image: https://images.blog.cedard.top/page/links/laoliu.png
   - title: Jiman
     description: crazy math lover
     website: https://noonelovesyou.org/
-    image: saya.jpg
+    image: https://images.blog.cedard.top/page/links/saya.jpg
 menu:
     main: 
         weight: 4
