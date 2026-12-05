@@ -13,6 +13,10 @@ links:
     description: Male / Lazy / Coding
     website: https://blog.udon.eu.org/
     image: laoliu.png
+  - title: Jiman
+    description: crazy math lover
+    website: https://noonelovesyou.org/
+    image: saya.jpg
 menu:
     main: 
         weight: 4
