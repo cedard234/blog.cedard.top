@@ -94,7 +94,7 @@ reboot = when-needed
 To match that, Kuma has a weekly maintenance window on **Mondays 2:00–3:30 AM Pacific**, so a reboot doesn't count as an outage. Alerts go out by email from `status@cedard.top` through [Resend](https://resend.com) whenever something goes down or recovers, except during maintenance, and Kuma keeps 180 days of history.
 
 ## Cloudflare housekeeping
-While I was in the Cloudflare dashboard anyway, I deleted the `koishi` record, which was pointing at an old Oracle VM that had already been terminated, and removed the UptimeRobot Worker route for `status` now that it's a tunnel. I also added DMARC (`p=none` for now, just collecting reports) and an SPF record of `-all` on the apex, which basically says "nothing sends mail as bare `cedard.top`" (Resend sends from its own subdomain, so it isn't affected). Finally I turned on Always Use HTTPS, set the minimum TLS version to 1.2, and switched the SSL mode to Full (strict).
+While I was in the Cloudflare dashboard anyway, I deleted the `koishi` record, which was pointing at an old Oracle VM that had already been terminated, and removed the UptimeRobot Worker route for `status` now that it's a tunnel. I also added DMARC (`p=none` for now, just collecting reports) and set up Cloudflare Email Routing, so `admin@cedard.top` now forwards to my personal inbox, which means if you need to reach me about any of my services, that's the address to use (Resend still sends the status alerts from its own subdomain, so it isn't affected). Finally I turned on Always Use HTTPS, set the minimum TLS version to 1.2, and switched the SSL mode to Full (strict).
 
 The apex `cedard.top` itself still doesn't go anywhere useful, so that's on the TODO list, and it should probably just redirect to this blog.
 
