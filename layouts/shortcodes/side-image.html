@@ -1,0 +1,22 @@
+{{- /* side-image: image in a left column, text on the right; stacks on narrow screens.
+        Usage:
+          {{< side-image src="yukari.jpg" width="35%" caption="Artwork by [name](url)" >}}
+          Markdown text goes here.
+          {{< /side-image >}}
+        src: a file in the post's folder, or a full URL.
+        width: the image column's width (default 35%).
+        caption: optional, Markdown allowed. */ -}}
+{{- $src := .Get "src" -}}
+{{- with .Page.Resources.Get $src }}{{ $src = .RelPermalink }}{{ end -}}
+{{- $width := .Get "width" | default "35%" -}}
+<div class="side-image" style="--side-image-width: {{ $width | safeCSS }}">
+    <figure class="side-image__figure">
+        <img src="{{ $src }}" alt="{{ .Get "alt" }}" loading="lazy">
+        {{- with .Get "caption" }}
+        <figcaption>{{ $.Page.RenderString . }}</figcaption>
+        {{- end }}
+    </figure>
+    <div class="side-image__text">
+        {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    </div>
+</div>
