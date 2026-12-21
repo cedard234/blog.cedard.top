@@ -19,6 +19,8 @@ DRY_RUN = "--dry-run" in sys.argv[1:]
 
 IMAGE_RE = re.compile(r'!\[((?:[^\[\]]|\[[^\]]*\](?:\([^)]*\))?)*)\]\((?!https?://)([^)]+)\)')  # alt may contain [text](url); note a link inside alt text never renders as a link
 VIDEO_RE = re.compile(r'(<video\b[^>]*\bsrc=")(?!https?://)([^"]+)(")')
+# src="..." inside a shortcode call, e.g. {{< side-image src="yukari.jpg" ... >}}
+SHORTCODE_SRC_RE = re.compile(r'(\{\{[<%][^}]*?\bsrc=")(?!https?://|/)([^"]+)(")')
 # image: keys in YAML front matter, top-level or nested/list items (e.g. links[].image on the links page).
 # [ \t]: don't cross into the next line when image: is empty. Applied only inside the front matter block.
 FRONTMATTER_RE = re.compile(r'^([ \t]*(?:-[ \t]+)?image:[ \t]*)(?!https?://)(\S.*)$', re.MULTILINE)
@@ -59,6 +61,7 @@ for root, dirs, files in os.walk(CONTENT_DIR):
                 src = src[:-4] + '.mp4'
             return f'{m.group(1)}{r2_prefix}/{src}{m.group(3)}'
         updated = VIDEO_RE.sub(rewrite_video, updated)
+        updated = SHORTCODE_SRC_RE.sub(lambda m: f'{m.group(1)}{r2_prefix}/{m.group(2)}{m.group(3)}', updated)
         updated = FM_BLOCK_RE.sub(lambda fm: FRONTMATTER_RE.sub(rewrite_fm, fm.group(0)), updated, count=1)
 
         if updated != original:
