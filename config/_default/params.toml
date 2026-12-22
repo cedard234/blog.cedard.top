@@ -51,7 +51,22 @@ SortBy              = "default"
 ## Comments
 [comments]
     enabled  = true
-    provider = "disqus"
+    provider = "giscus"
+
+    [comments.giscus]
+        repo             = "cedard234/blog.cedard.top"
+        repoID           = "R_kgDOS_28_Q"
+        category         = "General"
+        categoryID       = "DIC_kwDOS_28_c4DOIsD"
+        mapping          = "pathname"
+        strict           = 0
+        reactionsEnabled = 1
+        emitMetadata     = 0
+        inputPosition    = "bottom"
+        lightTheme       = "light"
+        darkTheme        = "dark"
+        lang             = "en"
+        loading          = "lazy"
 
     # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
     # Copy the configurations you need from there and paste it here.
